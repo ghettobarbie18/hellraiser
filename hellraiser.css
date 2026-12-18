@@ -69,7 +69,9 @@
     overflow-y: auto;
     overflow-x: hidden;
     text-align: justify;
-    font-family: Georgia, serif;
+    font-family: "Pangolin", cursive;
+    font-weight: 400;
+    font-style: normal;
     font-size: 14px;
     text-shadow: 2px 2px 2px black;
     line-height: 1.7;
