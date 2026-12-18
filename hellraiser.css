@@ -22,7 +22,7 @@
     background-size: cover;
     background-repeat: no-repeat;
     background-attachment: fixed;
-    filter: grayscale(80%);
+    filter: grayscale(90%);
     pointer-events: none;
 }
 
@@ -47,12 +47,12 @@
     width: 500px;
     height: 100px;
     position: relative;
-    top: 70px;
+    top: 80px;
     left: 50%;
     transform: translatex(-50%);
     z-index: 10;
     filter: grayscale(80%);
-    background-image: url("https://cdnb.artstation.com/p/assets/images/images/004/535/271/large/antonio-j-manzanedo-personal-art-work-by-manzanedo-d7392ik.jpg?1484385501");
+    background-image: url("https://cdna.artstation.com/p/assets/images/images/034/415/000/large/einar-martinsen-26.jpg?1612240413");
     background-position: center;
     background-size: cover;
     border: 2px solid white;
