@@ -67,6 +67,19 @@
     border: 2px solid white;
 }
 
+.hellraiser-image {
+    width: 420px;
+    height: 480px;
+    position: relative;
+    bottom: 50px;
+    right: 20%;
+    transform: translatex(-20%);
+    z-index: 10;
+    background-image: url("https://i.imgur.com/QE0krpt.png")
+    background-position: center;
+    background-size: cover;
+}
+
 /* SMALLER SCREENS */
 @media only screen and (max-width: 1200px) {
     .hell-template::before {
@@ -79,5 +92,6 @@
     <div class="hell-template">
     <div class="skull-image"></div>
     <div class="hell-title-image"></div>
+    <div class="hellraiser-image"></div>
 </div>
   </body>
