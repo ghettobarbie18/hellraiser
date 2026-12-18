@@ -66,20 +66,35 @@
     box-sizing: border-box;
 }
 
-/* TEXT AREA */
+/* SCROLLING TEXT BOX */
 .hell-text {
     width: 580px;
-    min-height: 700px;
-    margin: 20px auto 0;
-    padding: 20px;
+    height: 480px;
+    margin: 120px auto 0;
+    padding: 20px 25px;
     position: relative;
     z-index: 2;
     box-sizing: border-box;
+    overflow-y: auto;
+    overflow-x: hidden;
     text-align: justify;
     font-family: Georgia, serif;
     font-size: 14px;
     line-height: 1.7;
     color: white;
+}
+
+/* CUSTOM SCROLLBAR */
+.hell-text::-webkit-scrollbar {
+    width: 5px;
+}
+
+.hell-text::-webkit-scrollbar-track {
+    background: #09080b;
+}
+
+.hell-text::-webkit-scrollbar-thumb {
+    background: #555;
 }
 
 /* HELLRAISER IMAGE */
@@ -94,15 +109,6 @@
     background-size: contain;
     background-repeat: no-repeat;
     z-index: 10;
-    pointer-events: none;
-}
-
-/* RESERVED TEXT WRAPPING SPACE */
-.hell-wrap-space {
-    float: right;
-    width: 260px;
-    height: 330px;
-    shape-outside: margin-box;
     pointer-events: none;
 }
 </style>
@@ -127,7 +133,6 @@ Cumque lorem in dolore est expedita harum rerum non. Quos deleniti mollit proide
 Dignissimos vero id eiusmod enim quibusdam elit maxime et temporibus. Et excepteur laboris et et consectetur eiusmod est quod non. Enim rerum eu autem et ex in duis anim at irure laborum et. Ut cum elit qui autem aliquip dolorum omnis rerum qui excepturi nostrud.
 <p>
 Do id quo id consequat nihil cumque dolor et. Enim sed maxime laborum distinctio labore dolor. Animi dolor vero incididunt dolore et praesentium pariatur aliqua qui. Eum magna ullamco et assumenda elit dignissimos sint et.
-    <div class="hell-wrap-space"></div>
     </div>
     <div class="hellraiser-image"></div>
 </div>
