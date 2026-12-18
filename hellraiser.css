@@ -1,6 +1,6 @@
 .hell-template {
-    width: 700px;
-    height: 650px;
+    width: 650px;
+    height: 700px;
     margin: auto;
     z-index: 0;
     isolation: isolate;
@@ -25,8 +25,14 @@
 .skull-image {
     width: 500px;
     height: 300px;
+    position: relative;
+    inset: 0;
+    z-index: 5;
     margin: auto;
     top: 0;
     position: relative;
-    background-image:url("https://i.imgur.com/6BLzITo.png") center / cover no-repeat;
+    background-image:url("https://i.imgur.com/6BLzITo.png");
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
 }
