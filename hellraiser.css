@@ -72,7 +72,7 @@
     font-family: "Pangolin", cursive;
     font-weight: 400;
     font-style: normal;
-    font-size: 14px;
+    font-size: 15px;
     text-shadow: 2px 2px 2px black;
     line-height: 1.7;
     color: white;
@@ -119,4 +119,13 @@
     background-repeat: no-repeat;
     z-index: 10;
     pointer-events: none;
+}
+
+/* HELLRAISER SPEECH */
+.hellraiser-speech {
+    font-family: "Metal Mania", system-ui;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 15px;
+    color: #09080b;
 }
