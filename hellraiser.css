@@ -51,6 +51,7 @@
     left: 50%;
     transform: translatex(-50%);
     z-index: 10;
+    filter: grayscale(80%);
     background-image: url("https://cdnb.artstation.com/p/assets/images/images/044/225/635/large/finnian-macmanus-finnian-macmanus-technodeath-forpack.jpg?1639428844");
     background-position: center;
     background-size: cover;
