@@ -1,1 +1,69 @@
+.hell template {
+    width: 500px;
+    height: 650px;
+    margin: auto;
+    border: 2px solid black;
+    position: relative;
+    overflow: hidden;
+}
 
+/* ORNAMENT IMAGE */
+.gothic-ornament {
+    position: absolute;
+    width: 125px;
+    height: 125px;
+    background-image: url("https://images.openai.com/static-rsc-4/mPaVsoiChv92twgz5N7j7eVSm3Y63iamhgT2z70d8RJiFZUa9NOvmR83mWCKU3qAG8PMzpfhiH6Y4ZpS4FPB-9jcoR480IXdO8ua--sp85-RLszUmiUgwJFyoldwmKmpdXEagg81jmLvrZKLZ60jRyeWPdI4JtIUWJrDKAhUEwq3Ur7PHX-ww1SGFcdSawJD?purpose=fullsize");
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: contain;
+    pointer-events: none;
+    z-index: 5;
+}
+
+/* TOP LEFT */
+.gothic-ornament.top-left {
+    top: 0;
+    left: 0;
+}
+
+/* TOP RIGHT */
+.gothic-ornament.top-right {
+    top: 0;
+    right: 0;
+    transform: rotate(90deg);
+}
+
+/* BOTTOM LEFT */
+.gothic-ornament.bottom-left {
+    bottom: 0;
+    left: 0;
+    transform: rotate(-90deg);
+}
+
+/* BOTTOM RIGHT */
+.gothic-ornament.bottom-right {
+    bottom: 0;
+    right: 0;
+    transform: rotate(180deg);
+}
+
+/* CONTENT */
+.gothic-inner {
+    position: relative;
+    z-index: 2;
+}
+
+.gothic-title {
+    font-family: Georgia, serif;
+    font-size: 32px;
+    color: #b5a3a5;
+    text-align: center;
+    letter-spacing: 4px;
+}
+
+.gothic-text {
+    color: #c5bfc2;
+    font-family: Georgia, serif;
+    font-size: 15px;
+    line-height: 1.8;
+}
