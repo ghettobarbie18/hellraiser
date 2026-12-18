@@ -62,26 +62,31 @@
     width: 580px;
     min-height: 500px;
     margin: 20px auto;
+    padding: 20px;
     position: relative;
     z-index: 2;
     box-sizing: border-box;
-    padding: 20px;
+
     font-family: Georgia, serif;
     font-size: 14px;
-    text-align: justify;
     line-height: 1.7;
     color: white;
-    overflow: hidden;
 }
 
 /* HELLRAISER IMAGE */
 .hellraiser-image {
     width: 250px;
     height: 350px;
+
     float: right;
-    margin: 200px -40px 0px 15px;
+    shape-outside: margin-box;
+    margin: 0 -5px 0 15px;
+
+    position: relative;
+    top: 0;
+
     background-image: url("https://i.imgur.com/QE0krpt.png");
-    background-position: center top;
+    background-position: center bottom;
     background-size: contain;
     background-repeat: no-repeat;
 }
