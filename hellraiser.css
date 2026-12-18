@@ -98,11 +98,12 @@
     position: relative;
     z-index: 10;
     left: 10px;
-    bottom: 10px;
+    bottom: -50px;
     font-family: "Long Cang", cursive;
     font-weight: 400;
     font-style: normal;
     font-size: 60px;
+    text-align: center;
     color: #09080b;
 }
 
