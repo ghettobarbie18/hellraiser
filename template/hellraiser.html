@@ -50,15 +50,20 @@
 .skull-image {
     width: 500px;
     height: 300px;
-    position: relative;
-    z-index: 5;
-    margin: auto;
+
+    position: absolute;
     top: -50px;
+    left: 50%;
+    transform: translateX(-50%);
+
+    z-index: 10;
 
     background-image: url("https://i.imgur.com/6BLzITo.png");
     background-position: center;
-    background-size: cover;
+    background-size: contain;
     background-repeat: no-repeat;
+
+    pointer-events: none;
 }
 
 /* SMALLER SCREENS */
