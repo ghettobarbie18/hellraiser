@@ -9,29 +9,44 @@
     overflow: hidden;
 }
 
+/* MOVING BACKGROUND */
 .hell-template::before {
     content: "";
     position: absolute;
-    inset: 0;
-    z-index: 0;
+    inset: -100px 0;
+    z-index: -1;
+
     background-image: url("https://cdnb.artstation.com/p/assets/images/images/029/101/307/large/anato-finnstark-web-petit.jpg?1596466788");
-    background-position: center;
+
+    background-position: center top;
     background-size: cover;
     background-repeat: no-repeat;
-    background-attachment: fixed;
+
+    animation: hell-scroll 25s linear infinite alternate;
     pointer-events: none;
 }
 
+/* BACKGROUND MOVEMENT */
+@keyframes hell-scroll {
+    0% {
+        transform: translateY(0);
+    }
+
+    100% {
+        transform: translateY(100px);
+    }
+}
+
+/* SKULL IMAGE */
 .skull-image {
-    width: 650px;
+    width: 500px;
     height: 300px;
     position: relative;
-    inset: 0;
     z-index: 5;
     margin: auto;
     top: -50px;
-    position: relative;
-    background-image:url("https://i.imgur.com/6BLzITo.png");
+
+    background-image: url("https://i.imgur.com/6BLzITo.png");
     background-position: center;
     background-size: cover;
     background-repeat: no-repeat;
@@ -40,7 +55,6 @@
 /* SMALLER SCREENS */
 @media only screen and (max-width: 1200px) {
     .hell-template::before {
-        background-attachment: scroll;
-        background-position: center center;
+        animation-duration: 35s;
     }
 }
