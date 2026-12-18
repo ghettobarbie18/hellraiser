@@ -97,8 +97,8 @@
     height: 100%;
     position: relative;
     z-index: 10;
-    left: 10px;
-    bottom: -100px;
+    left: -20px;
+    bottom: -150px;
     font-family: "Long Cang", cursive;
     font-weight: 400;
     font-style: normal;
@@ -127,6 +127,6 @@
     font-family: "Metal Mania", system-ui;
     font-weight: 400;
     font-style: normal;
-    font-size: 17px;
+    font-size: 18px;
     color: #09080b;
 }
