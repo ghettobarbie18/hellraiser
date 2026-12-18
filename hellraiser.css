@@ -57,15 +57,17 @@
     box-sizing: border-box;
 }
 
-/* TEXT AREA */
+/* SCROLLING TEXT BOX */
 .hell-text {
     width: 580px;
-    min-height: 700px;
-    margin: 20px auto 0;
-    padding: 20px;
+    height: 480px;
+    margin: 120px auto 0;
+    padding: 20px 25px;
     position: relative;
     z-index: 2;
     box-sizing: border-box;
+    overflow-y: auto;
+    overflow-x: hidden;
     text-align: justify;
     font-family: Georgia, serif;
     font-size: 14px;
@@ -73,26 +75,30 @@
     color: white;
 }
 
-/* HELLRAISER IMAGE - BOTTOM RIGHT */
+/* CUSTOM SCROLLBAR */
+.hell-text::-webkit-scrollbar {
+    width: 5px;
+}
+
+.hell-text::-webkit-scrollbar-track {
+    background: #09080b;
+}
+
+.hell-text::-webkit-scrollbar-thumb {
+    background: #555;
+}
+
+/* HELLRAISER IMAGE */
 .hellraiser-image {
     width: 280px;
     height: 380px;
-    float: right;
-    position: relative;
-    margin: 0 -20px -100px 15px;
+    position: absolute;
+    right: -35px;
+    bottom: -50px;
     background-image: url("https://i.imgur.com/QE0krpt.png");
     background-position: center bottom;
     background-size: contain;
     background-repeat: no-repeat;
-    z-index: 5;
-    pointer-events: none;
-}
-
-/* RESERVED TEXT WRAPPING SPACE */
-.hell-wrap-space {
-    float: right;
-    width: 260px;
-    height: 330px;
-    shape-outside: margin-box;
+    z-index: 10;
     pointer-events: none;
 }
