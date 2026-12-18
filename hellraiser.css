@@ -1,6 +1,6 @@
 .hell-template {
     width: 650px;
-    min-height: 500px;
+    height: 500px;
     margin: 150px auto 30px;
     position: relative;
     isolation: isolate;
