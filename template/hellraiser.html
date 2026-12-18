@@ -67,17 +67,23 @@
     border: 2px solid white;
 }
 
+.hell-text {
+    width: 480px;
+    height: 500px;
+    font-family: georgia;
+    font-size: 14px;
+    color: white;
+}
+
 .hellraiser-image {
     width: 420px;
     height: 480px;
-    position: relative;
-    bottom: 50px;
-    right: 20%;
-    transform: translatex(-20%);
-    z-index: 10;
+    float: right;
+    margin: 20px 0 15px 20px;
     background-image: url("https://i.imgur.com/QE0krpt.png");
     background-position: center;
-    background-size: cover;
+    background-size: contain;
+    background-repeat: no-repeat;
 }
 
 /* SMALLER SCREENS */
@@ -92,6 +98,8 @@
     <div class="hell-template">
     <div class="skull-image"></div>
     <div class="hell-title-image"></div>
+    <div class="hell-text">
     <div class="hellraiser-image"></div>
+    </div>
 </div>
   </body>
