@@ -71,26 +71,31 @@
     width: 580px;
     min-height: 500px;
     margin: 20px auto;
+    padding: 20px;
     position: relative;
     z-index: 2;
     box-sizing: border-box;
-    padding: 20px;
+    text-align: justify;
     font-family: Georgia, serif;
     font-size: 14px;
-    text-align: justify;
     line-height: 1.7;
     color: white;
-    overflow: hidden;
 }
 
 /* HELLRAISER IMAGE */
 .hellraiser-image {
     width: 250px;
     height: 350px;
+
     float: right;
-    margin: 200px -40px 0px 15px;
+    shape-outside: margin-box;
+    margin: 0 -5px 0 15px;
+
+    position: relative;
+    top: 0;
+
     background-image: url("https://i.imgur.com/QE0krpt.png");
-    background-position: center top;
+    background-position: center bottom;
     background-size: contain;
     background-repeat: no-repeat;
 }
@@ -101,7 +106,6 @@
     <div class="skull-image"></div>
     <div class="hell-title-image"></div>
     <div class="hell-text">
-        <div class="hellraiser-image"></div>
 Lorem ipsum dolor sit amet consectetur adipiscing elit. Excepturi qui est fugiat est sed ducimus quos. Autem dolor omnis id do anim qui ducimus dolor omnis ea dignissimos.
 <p>
 Culpa ducimus tempor harum tempore est et id. Nulla omnis est quo et cumque nobis temporibus veniam reprehenderit deserunt sint eiusmod. Ut aute soluta in mollitia culpa distinctio blanditiis fugiat. Dolore ex consectetur voluptatum praesentium atque assumenda minim placeat.
@@ -111,6 +115,7 @@ Repellendus id ipsum nostrud eligendi id est occaecat animi placeat. Anim eiusmo
 Dolor occaecat culpa maxime lorem et dolor laborum id deleniti odio est. Pariatur quo tempor cillum sunt in. Eos imperdiet mollitia ea cumque quis imperdiet atque occaecat. Consequat qui officia dolorum sint eiusmod in quibusdam aut cupidatat cupidatat.
 <p>
 Voluptas illum ullamco iusto reprehenderit occaecat elit vero reprehenderit. Qui et facilis in dolor tempore et duis non ut ipsum. Nulla accusamus et fugiat in et.
+    <div class="hellraiser-image"></div>
     </div>
 </div>
   </body>
