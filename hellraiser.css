@@ -1,7 +1,7 @@
 .hell-template {
     width: 650px;
-    height: 700px;
-    margin: auto;
+    height: 750px;
+    margin: 150px auto 30px;
     position: relative;
     isolation: isolate;
     border: 2px solid black;
