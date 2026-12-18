@@ -9,10 +9,9 @@
 <style>
 .hell-template {
     width: 650px;
-    height: 700px;
+    min-height: 700px;
     margin: 150px auto 30px;
     position: relative;
-    z-index: 1;
     isolation: isolate;
     border: 2px solid black;
     box-sizing: border-box;
@@ -52,45 +51,47 @@
     pointer-events: none;
 }
 
+/* TITLE IMAGE */
 .hell-title-image {
     width: 500px;
     height: 100px;
+    margin: 80px auto 30px;
     position: relative;
-    top: 100px;
-    left: 50%;
-    transform: translatex(-50%);
-    z-index: 10;
+    z-index: 2;
     filter: grayscale(80%);
     background-image: url("https://cdna.artstation.com/p/assets/images/images/034/415/000/large/einar-martinsen-26.jpg?1612240413");
     background-position: center;
     background-size: cover;
     border: 2px solid white;
+    box-sizing: border-box;
 }
 
+/* TEXT AREA */
 .hell-text {
-    width: 480px;
-    height: 500px;
-    font-family: georgia;
+    width: 580px;
+    min-height: 500px;
+    margin: 20px auto;
+    position: relative;
+    z-index: 2;
+    box-sizing: border-box;
+    padding: 20px;
+    font-family: Georgia, serif;
     font-size: 14px;
+    line-height: 1.7;
     color: white;
+    overflow: hidden;
 }
 
+/* HELLRAISER IMAGE */
 .hellraiser-image {
-    width: 420px;
-    height: 480px;
+    width: 250px;
+    height: 350px;
     float: right;
-    margin: 20px 0 15px 20px;
+    margin: 5px 0 15px 15px;
     background-image: url("https://i.imgur.com/QE0krpt.png");
-    background-position: center;
+    background-position: center top;
     background-size: contain;
     background-repeat: no-repeat;
-}
-
-/* SMALLER SCREENS */
-@media only screen and (max-width: 1200px) {
-    .hell-template::before {
-        animation-duration: 35s;
-    }
 }
 </style>
 </head>
@@ -99,7 +100,7 @@
     <div class="skull-image"></div>
     <div class="hell-title-image"></div>
     <div class="hell-text">
-    <div class="hellraiser-image"></div>
+        <div class="hellraiser-image"></div>
 Lorem ipsum dolor sit amet consectetur adipiscing elit. Excepturi qui est fugiat est sed ducimus quos. Autem dolor omnis id do anim qui ducimus dolor omnis ea dignissimos.
 <p>
 Culpa ducimus tempor harum tempore est et id. Nulla omnis est quo et cumque nobis temporibus veniam reprehenderit deserunt sint eiusmod. Ut aute soluta in mollitia culpa distinctio blanditiis fugiat. Dolore ex consectetur voluptatum praesentium atque assumenda minim placeat.
