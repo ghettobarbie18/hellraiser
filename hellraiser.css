@@ -87,3 +87,12 @@
     z-index: 5;
     pointer-events: none;
 }
+
+/* RESERVED TEXT WRAPPING SPACE */
+.hell-wrap-space {
+    float: right;
+    width: 260px;
+    height: 330px;
+    shape-outside: margin-box;
+    pointer-events: none;
+}
