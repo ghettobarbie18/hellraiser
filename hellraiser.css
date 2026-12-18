@@ -36,3 +36,11 @@
     background-size: cover;
     background-repeat: no-repeat;
 }
+
+/* SMALLER SCREENS */
+@media only screen and (max-width: 1200px) {
+    .hell-template::before {
+        background-attachment: scroll;
+        background-position: center center;
+    }
+}
