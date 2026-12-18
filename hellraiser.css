@@ -1,26 +1,28 @@
 .hell-template {
     width: 650px;
     height: 700px;
-    margin: auto;
-    z-index: 0;
+    margin: 150px auto 30px;
+    position: relative;
+    z-index: 1;
     isolation: isolate;
     border: 2px solid black;
-    position: relative;
+    box-sizing: border-box;
     overflow: visible;
+    background: #09080b;
 }
 
-/* MOVING BACKGROUND */
+/* BACKGROUND LAYER */
 .hell-template::before {
     content: "";
     position: absolute;
-    inset: -100px 0;
+    inset: 0;
     z-index: -1;
 
     background-image: url("https://cdnb.artstation.com/p/assets/images/images/029/101/307/large/anato-finnstark-web-petit.jpg?1596466788");
-
     background-position: center top;
     background-size: cover;
     background-repeat: no-repeat;
+
     filter: grayscale(80%);
     animation: hell-scroll 25s linear infinite alternate;
     pointer-events: none;
@@ -29,11 +31,10 @@
 /* BACKGROUND MOVEMENT */
 @keyframes hell-scroll {
     0% {
-        transform: translateY(0);
+        background-position: center 0;
     }
-
     100% {
-        transform: translateY(100px);
+        background-position: center 100px;
     }
 }
 
@@ -53,6 +54,7 @@
     background-position: center;
     background-size: contain;
     background-repeat: no-repeat;
+
     pointer-events: none;
 }
 
