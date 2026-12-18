@@ -21,7 +21,7 @@
     background-position: center top;
     background-size: cover;
     background-repeat: no-repeat;
-
+    filter: grayscale(100%);
     animation: hell-scroll 25s linear infinite alternate;
     pointer-events: none;
 }
@@ -43,7 +43,7 @@
     height: 300px;
 
     position: absolute;
-    top: -50px;
+    top: -100px;
     left: 50%;
     transform: translateX(-50%);
 
