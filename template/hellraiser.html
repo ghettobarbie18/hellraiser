@@ -15,10 +15,45 @@
     margin: 150px auto 30px;
     position: relative;
     isolation: isolate;
-    border: 2px solid black;
+    border: 5px solid transparent;
     box-sizing: border-box;
     overflow: visible;
     background: #09080b;
+    background-clip: padding-box;
+}
+
+/* THICK MOVING GRADIENT BORDER */
+.hell-template::after {
+    content: "";
+    position: absolute;
+    inset: -5px;
+    z-index: -1;
+    padding: 5px;
+    background: linear-gradient(
+        135deg,
+        #09080b,
+        #650000,
+        #c00000,
+        #1a1a1a,
+        #777777,
+        #450000,
+        #09080b
+    );
+    background-size: 400% 400%;
+    animation: hell-border 8s ease infinite;
+    pointer-events: none;
+}
+
+@keyframes hell-border {
+    0% {
+        background-position: 0% 50%;
+    }
+    50% {
+        background-position: 100% 50%;
+    }
+    100% {
+        background-position: 0% 50%;
+    }
 }
 
 /* SCROLLING BACKGROUND */
