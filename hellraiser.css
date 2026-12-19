@@ -19,17 +19,18 @@
     z-index: -1;
     padding: 5px;
     background: linear-gradient(
-        135deg,
-        #09080b,
-        #650000,
-        #c00000,
-        #1a1a1a,
-        #777777,
-        #450000,
-        #09080b
-    );
-    background-size: 400% 400%;
-    animation: hell-border 8s ease infinite;
+    135deg,
+    #050505,
+    #777777,
+    #c0c0c0,
+    #343b46,
+    #171717,
+    #a6a6a6,
+    #252525,
+    #090909
+);
+background-size: 400% 400%;
+animation: hell-border 8s ease infinite;
     pointer-events: none;
 }
 
