@@ -133,13 +133,13 @@ animation: hell-border 8s ease infinite;
     height: 100%;
     position: relative;
     z-index: 10;
-    left: -80px;
-    bottom: -180px;
+    left: -90px;
+    bottom: -160px;
     font-family: "Manufacturing Consent", system-ui;
     font-weight: 400;
     font-style: normal;
-    font-size: 80px;
-    letter-spacing: 2px;
+    font-size: 100px;
+    letter-spacing: 4px;
     text-align: center;
     color: #09080b;
 }
